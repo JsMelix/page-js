@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Metaverse - Learn JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="metaverse-container">
+        <!-- Floating Particles Background -->
+        <div class="particles" id="particles"></div>
+        
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <h1>JS <span class="gradient-text">Metaverse</span></h1>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn active" data-section="challenges">Challenges</button>
+                <button class="nav-btn" data-section="progress">Progress</button>
+                <button class="nav-btn" data-section="about">About</button>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Challenges Section -->
+            <section id="challenges" class="section active">
+                <div class="section-header">
+                    <h2>Choose Your Challenge</h2>
+                    <p>Master JavaScript through interactive challenges</p>
+                </div>
+                
+                <div class="challenge-grid" id="challengeGrid">
+                    <!-- Challenges will be dynamically inserted here -->
+                </div>
+
+                <!-- Challenge Modal -->
+                <div class="modal" id="challengeModal">
+                    <div class="modal-content">
+                        <button class="modal-close" id="modalClose">&times;</button>
+                        <div class="modal-header">
+                            <h3 id="modalTitle">Challenge Title</h3>
+                            <div class="difficulty-badge" id="modalDifficulty">Easy</div>
+                        </div>
+                        <div class="modal-body">
+                            <div class="challenge-description">
+                                <h4>📖 Mission Brief</h4>
+                                <p id="modalDescription">Description here</p>
+                            </div>
+                            <div class="code-editor">
+                                <h4>💻 Code Editor</h4>
+                                <textarea id="codeEditor" placeholder="Write your JavaScript code here..."></textarea>
+                                <div class="editor-hints">
+                                    <p id="modalHint">💡 Hint: Click here for help</p>
+                                </div>
+                            </div>
+                            <div class="challenge-output">
+                                <h4>🖥️ Output Console</h4>
+                                <div class="console" id="consoleOutput">
+                                    <span class="console-prompt">></span>
+                                    <span class="console-placeholder">Your output will appear here...</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-secondary" id="hintBtn">💡 Get Hint</button>
+                            <button class="btn btn-primary" id="runBtn">▶️ Run Code</button>
+                            <button class="btn btn-success" id="submitBtn">🚀 Submit Solution</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Section -->
+            <section id="progress" class="section">
+                <div class="section-header">
+                    <h2>Your Progress</h2>
+                    <p>Track your JavaScript mastery journey</p>
+                </div>
+                <div class="progress-container">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">🏆</div>
+                            <div class="stat-value" id="totalCompleted">0</div>
+                            <div class="stat-label">Challenges Completed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⭐</div>
+                            <div class="stat-value" id="totalStars">0</div>
+                            <div class="stat-label">Stars Earned</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🔥</div>
+                            <div class="stat-value" id="currentStreak">0</div>
+                            <div class="stat-label">Day Streak</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📊</div>
+                            <div class="stat-value" id="completionRate">0%</div>
+                            <div class="stat-label">Completion Rate</div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-chart">
+                        <h3>Skill Progress</h3>
+                        <div class="skill-bars" id="skillBars">
+                            <!-- Skill bars will be dynamically inserted -->
+                        </div>
+                    </div>
+
+                    <div class="achievements">
+                        <h3>🏅 Achievements</h3>
+                        <div class="achievements-grid" id="achievementsGrid">
+                            <!-- Achievements will be dynamically inserted -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <div class="section-header">
+                    <h2>About JS Metaverse</h2>
+                    <p>Your gateway to JavaScript mastery</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-card">
+                        <h3>🎯 What is JS Metaverse?</h3>
+                        <p>JS Metaverse is an interactive learning platform designed to help you master JavaScript through hands-on challenges. Dive into a vibrant, futuristic world where coding becomes an adventure!</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>✨ Features</h3>
+                        <ul>
+                            <li>Interactive code editor with real-time execution</li>
+                            <li>Progressive difficulty levels</li>
+                            <li>Instant feedback and hints</li>
+                            <li>Progress tracking and achievements</li>
+                            <li>Modern, immersive interface</li>
+                        </ul>
+                    </div>
+                    <div class="about-card">
+                        <h3>🚀 How to Use</h3>
+                        <ol>
+                            <li>Select a challenge from the grid</li>
+                            <li>Read the mission brief carefully</li>
+                            <li>Write your solution in the code editor</li>
+                            <li>Test your code with the Run button</li>
+                            <li>Submit when ready to earn stars!</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Built with 💜 for JavaScript learners everywhere</p>
+            <p class="footer-note">Start your coding journey in the metaverse!</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
